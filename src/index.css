@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.dashboard-container {
+  max-width: 800px;
+  width: 100%;
+  background: #2a2a40;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #1e1e2f;
+  color: white;
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.output-box {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #007bff;
+  white-space: pre-wrap; /* Keeps the line breaks from your AI text */
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: #444;
+  margin: 40px 0;
+}
